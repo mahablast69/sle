@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Russ Auto Repair</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>Russ Auto Repair</h1>
+    <p>Fast • Reliable • Affordable</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+    <h2>Your Car Deserves the Best</h2>
+    <button onclick="bookNow(bookNow)">Book Appointment</button>
+</section>
+
+<section id="about" class="content">
+    <h2>About Us</h2>
+    <p>Russ Auto Repair has provided trusted service for over 9 years. We specialize in repairs, maintenance, and diagnostics.</p>
+</section>
+
+<section id="services" class="content">
+    <h2>Our Services</h2>
+    <div class="card-container">
+        <div class="card">Oil Changes</div>
+        <div class="card">Brake Repair</div>
+        <div class="card">Engine Diagnostics</div>
+        <div class="card">Tire Service</div>
+    </div>
+</section>
+
+<section id="reviews" class="content">
+    <h2>Customer Reviews</h2>
+
+    <div class="slideshow-container">
+
+        <div class="slide fade">
+            <img src="review1.jpg" alt="Customer Review 1">
+            <p class="review-text">"Fantastic service! Honest, professional, and reputable. I feel taken care of from start to finish, which has made Russ my go-to person any time I have car troubles . Highly recommend. - Melanie </p>
+        </div>
+
+        <div class="slide fade">
+            <img src="review2.jpg" alt="Customer Review 2">
+            <p class="review-text">"They fixed my brakes same day. Highly recommend!" – Sarah L.</p>
+        </div>
+
+        <div class="slide fade">
+            <img src="review3.jpg" alt="Customer Review 3">
+            <p class="review-text">"Professional staff and great customer service." – James R.</p>
+        </div>
+
+        <a class="prev" onclick="changeSlide(-1)">❮</a>
+        <a class="next" onclick="changeSlide(1)">❯</a>
+
+    </div>
+</section>
+
+<section id="contact" class="content">
+    <h2>Contact Us</h2>
+    <p>📍  3530 NJ-33, Neptune, NJ 07753</p>
+    <p>📞 (732) 687 3020</p>
+</section>
+
+<footer>
+    <p>© 2026 Russ Auto Repair</p>
+</footer>
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
